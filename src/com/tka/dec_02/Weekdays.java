@@ -1,0 +1,41 @@
+package com.tka.dec_02;
+
+public class Weekdays {
+	public static void main(String[] args) {
+		int input = 2;
+		
+		if (input == 1) {
+			System.out.println("Monday");
+		}
+		else if (input == 2) {
+			System.out.println("Mangalvaar");
+		}
+
+		else if (input == 2) {
+			System.out.println("Tuesday");
+		}
+
+		else if (input == 3) {
+			System.out.println("Wednesday");
+
+		}
+
+		else if (input == 4) {
+			System.out.println("Thursday");
+		}
+
+		else if (input == 5) {
+			System.out.println("Friday");
+		}
+		else if (input == 6) {
+			System.out.println("Saturday");
+		} 
+		else if (input == 7) {
+			System.out.println("Sunday");
+		} 
+		else if (input == 10) {
+			System.out.println("Not a valid weekday");
+		}
+
+	}
+}
