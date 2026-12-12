@@ -16,9 +16,9 @@ public class FibonacciPrime {
 						cnt++;
 				
 			}
-				if(cnt==2) {
+				if(cnt==2) 
 					System.out.println("Previous Prime: "+n);
-					primecount++;
+				
 		for(int i=1;i<=num;i++) {
 		
 			System.out.print(a+" ");
@@ -31,5 +31,7 @@ public class FibonacciPrime {
 	}
 		
 	}
-
+	}
 }
+
+

@@ -15,6 +15,7 @@ public static void main(String[] args) {
         count++;
         temp =temp/10;
     }
+	
 	  temp=num;
 	while(temp!=0) {
 		int last=temp%10;
