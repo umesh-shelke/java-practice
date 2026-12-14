@@ -2,7 +2,7 @@ package com.tka.dec_08;
 
 public class PrimeNumber {
 	public static void main(String[] args) {
-		int n = 1;
+		int n = 2;
 		int count = 2;
 		for (int i = 2; i < Math.sqrt(n); i++) {
 			if (n % i == 0)
