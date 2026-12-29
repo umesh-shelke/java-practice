@@ -40,12 +40,7 @@ public class Main {
     	 PrimeArray obj =new PrimeArray();
     	Scanner sc=new Scanner(System.in);
     	int num = 0;
-    	
-		for(int i=0;i<arr.length;i++) {
-			System.out.println("\nEnter Number:");
-	    	num=sc.nextInt();
-	    	obj.isPrime(num);
-	    	obj.printArray();
+    
 		}
 			
 		
@@ -53,5 +48,5 @@ public class Main {
   
 
     }
-}
+
 
