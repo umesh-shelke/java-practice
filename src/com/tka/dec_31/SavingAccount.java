@@ -2,10 +2,10 @@ package com.tka.dec_31;
 
 public class SavingAccount extends Account {
 
-	int min_balance=1000;
+	final int min_balance=1000;
 	
 	public SavingAccount() {
-		// TODO Auto-generated constructor stub
+		
 	}
 
 	public SavingAccount(int accno, String name, double balance) {
@@ -14,6 +14,7 @@ public class SavingAccount extends Account {
 	}
 	
 	void deposit(double amount) {
+		if(amount>0)
 	     super.balance=super.balance+amount;
 	     System.out.println(amount+" Deposited Successfully");
 			System.out.println("Total amount:"+super.balance);
@@ -38,7 +39,5 @@ public class SavingAccount extends Account {
 		return "SavingAccount [accno=" + accno + ", name=" + name + ", balance=" + balance + ", min_balance="
 				+ min_balance + "]";
 	}
-	
-	
 	
 }

@@ -2,10 +2,10 @@ package com.tka.dec_31;
 
 public class CurrentAccount extends Account {
 
-	int min_balance=5000;
+	final int min_balance=5000;
 	
 	public CurrentAccount() {
-		// TODO Auto-generated constructor stub
+		
 	}
 
 	public CurrentAccount(int accno, String name, double balance) {
@@ -38,7 +38,5 @@ public class CurrentAccount extends Account {
 		return "CurrentAccount [accno=" + accno + ", name=" + name + ", balance=" + balance + ", min_balance="
 				+ min_balance + "]";
 	}
-	
-	
-	
+		
 }

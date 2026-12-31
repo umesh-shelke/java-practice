@@ -8,7 +8,6 @@ public class Account {
 	
 	
 	public Account() {
-		// TODO Auto-generated constructor stub
 	}
 	
 	
@@ -45,8 +44,5 @@ public class Account {
 	public String toString() {
 		return "Account [accno=" + accno + ", name=" + name + ", balance=" + balance + "]";
 	}
-	
-	
-	
 	
 }

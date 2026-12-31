@@ -3,7 +3,7 @@ package com.tka.dec_31;
 public class BankAppMain {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
 		System.out.println("Welcome To SBI");
 		Account a1=new Account(1234,"Umesh Shelke",2000);
 		a1.deposit(1000);
